@@ -1,0 +1,272 @@
+<!--
+
+Project: Food Ordering UI - Naruto Food Ordering UI
+
+Team Members: =====================================
+-- [011] > Krishna Saxena
+-- [013] > Keshav Ratn Jha
+-- [058] > Tanisk Agrawal
+-- [060] > Arpit Singh Kushwah
+
+Submitted To: =====================================
+-- [Trainer] > Mr. Monu Ojha Sir
+
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naruto Food Ordering UI | Web Tech PBL - Sem 1 - Sec A</title>
+    <!-- Imported font "DM Sans" and "Poppins" from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Linked CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Defined the icons and made them hidden on page -->
+    <svg class="hiddenIcons" xmlns="http://www.w3.org/2000/svg"><symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1"/><circle cx="19" cy="20" r="1"/><path d="M2 3h2l2.4 11.2a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6L22 7H5"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></symbol><symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol><symbol id="i-drink" viewBox="0 0 24 24"><path d="M7 9h10l-1 12H8L7 9Z"/><path d="m14 3 4 6M9 13h6"/></symbol><symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4c-8 0-14 3-14 10a6 6 0 0 0 6 6c7 0 10-7 8-16Z"/><path d="M4 21c3-5 7-8 12-11"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/></symbol><symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><rect x="13" y="13" width="8" height="8" rx="1"/></symbol><symbol id="i-fries" viewBox="0 0 24 24"><path d="m5 8 2 13h10l2-13H5Z"/><path d="m6 7 1-4M10 7V2M14 7V3M18 7l1-4"/></symbol><symbol id="i-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></symbol><symbol id="i-plate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M3 3v5M5 3v5M4 8v4M21 3v18M19 3v6h2"/></symbol><symbol id="i-course" viewBox="0 0 24 24"><path d="M4 10h16l-2 10H6L4 10Z"/><path d="M7 10V6h10v4M9 6V3h6v3M8 14h8"/></symbol><symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 11h18a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8Z"/><path d="M7 7c0-2 2-2 2-4M12 7c0-2 2-2 2-4M17 7c0-2 2-2 2-4"/></symbol><symbol id="i-south" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M5 12h14M8 8c2-2 6-2 8 0M8 16c2 2 6 2 8 0"/></symbol><symbol id="i-icecream" viewBox="0 0 24 24"><path d="m8 13 4 9 4-9"/><path d="M7 13a5 5 0 1 1 10 0H7Z"/><path d="M9 8c0-2 2-3 3-3"/></symbol><symbol id="i-dessert" viewBox="0 0 24 24"><path d="M4 11h16l-2 10H6L4 11Z"/><path d="M4 11c0-3 3-4 5-2 2-4 6-4 8 0 2-2 4-1 3 2"/><path d="M12 4V2"/></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4V5Z"/><path d="M8 9h8M8 13h5"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M7 3h10v18H7z"/><path d="M10 17h4"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol><symbol id="i-chef" viewBox="0 0 24 24"><path d="M6 11a4 4 0 1 1 7-3 4 4 0 1 1 5 3v9H6v-9Z"/><path d="M6 15h12M9 20v2M15 20v2"/></symbol><symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol></svg>
+
+    <!-- Loading Animation container -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <img class="pizza-animation" src="loading.gif">
+            <div class="loader-title">Cooking! Please wait while we load your menu...</div>
+            <div class="loader-subtitle">Serving you the best food since 1990s</div>
+        </div>
+    </div>
+
+    <header class="nav-headerBackground">
+        <div class="navbar-content-container">
+            <a class="ourProjectBrand" href="#home">
+                <span class="box-container-for-capitalN">N</span>
+                <span class="logo-headingsContainer">
+                    <span class="ourProjectBrand-title">Naruto Food Ordering</span>
+                    <span class="ourProjectBrand-tagline">Quality... In every Serve</span>
+                </span>
+            </a>
+
+            <nav class="desktop-links">
+                <a class="navbar-links-items" href="#home">Home</a>
+                <a class="navbar-links-items" href="#menu">Menu</a>
+                <button class="navbar-links-items" id="ordersButton" type="button">Your Orders</button>
+                <a class="navbar-links-items" href="#about">About</a>
+                <a class="navbar-links-items" href="#contact">Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="cart-button" id="openCartButton" type="button">
+                    <svg class="icon"><use href="#i-cart"></use></svg>
+                    <span>Your Picks</span>
+                    <span class="cart-dash">—</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <button class="menu-toggle" id="menuToggle" type="button">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <button id="mobileOrdersButton" type="button">Orders</button>
+            <a href="#about">About Us</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-inner">
+                <div class="hero-copy-area">
+                    <span class="eyebrow"><svg class="icon"><use href="#i-drink"></use></svg>Freshness in every bite</span>
+                    <h1><span>Good food</span><svg class="hero-arrow" viewBox="0 0 48 48"><path d="M5 24h34M27 10l14 14-14 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Great mood</span></h1>
+                    <p class="hero-copy">Hungry? Pick your favourite food, add it to your cart, and enjoy a fresh meal at your doorstep</p>
+                    <div class="hero-buttons">
+                        <a class="button button-primary" href="#menu">Explore Our Menu <svg class="icon"><use href="#i-arrow"></use></svg></a>
+                        <span class="hero-note"><svg class="icon"><use href="#i-info"></use></svg>Fresh Food · Easy Ordering</span>
+                    </div>
+                </div>
+
+                <div class="hero-features">
+                    <div class="hero-feature"><svg class="icon"><use href="#i-leaf"></use></svg><span>Fresh Ingredients</span></div>
+                    <div class="hero-feature"><svg class="icon"><use href="#i-clock"></use></svg><span>Easy Ordering</span></div>
+                    <div class="hero-feature"><svg class="icon"><use href="#i-heart"></use></svg><span>Made with Love</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="page-section" id="menu">
+            <div class="menu-heading">
+                <h2>Our Menu</h2>
+                <div class="menu-heading-row">
+                    <p>Choose from a very culturally diverse Menu and surprise yourself with the magic of our Chef's Hand!</p>
+                    <button class="button button-outline" id="menuOrdersButton" type="button">Got lost finding your order? <svg class="icon"><use href="#i-arrow"></use></svg></button>
+                </div>
+            </div>
+
+            <div class="category-list" id="categoryList">
+                <button class="category-button active" type="button" data-category="All"><svg class="icon"><use href="#i-grid"></use></svg>All</button>
+                <button class="category-button" type="button" data-category="Snacks"><svg class="icon"><use href="#i-fries"></use></svg>Snacks</button>
+                <button class="category-button" type="button" data-category="Starters"><svg class="icon"><use href="#i-star"></use></svg>Starters</button>
+                <button class="category-button" type="button" data-category="Full Course"><svg class="icon"><use href="#i-course"></use></svg>Full Course</button>
+                <button class="category-button" type="button" data-category="Juices & Beverages"><svg class="icon"><use href="#i-drink"></use></svg>Juices & Beverages</button>
+                <button class="category-button" type="button" data-category="Asian"><svg class="icon"><use href="#i-bowl"></use></svg>Asian</button>
+                <button class="category-button" type="button" data-category="South Indian"><svg class="icon"><use href="#i-south"></use></svg>South Indian</button>
+                <button class="category-button" type="button" data-category="Ice Creams"><svg class="icon"><use href="#i-icecream"></use></svg>Ice Creams</button>
+                <button class="category-button" type="button" data-category="Desserts"><svg class="icon"><use href="#i-dessert"></use></svg>Desserts</button>
+            </div>
+
+            <div class="menu-grid" id="menuGrid"></div>
+        </section>
+
+        <section class="page-section info-grid">
+            <article class="info-card" id="about">
+                <img class="about-image" src="AboutUs.png" alt="Naruto Food">
+                <div class="info-card-content">
+                    <div class="small-heading">About us</div>
+                    <h2>Amazing Food always brings us all together!</h2>
+                    <p>Naruto Food has tasty food for everyone. You can choose from Japanese dishes, full meals, snacks, and sweet treats. We want to make food ordering easy and simple</p>
+                    <div class="mission-box">
+                        <svg class="icon"><use href="#i-heart"></use></svg>
+                        <div><strong>Our Mission</strong><p>We want to make food ordering easy, offer tasty choices, and keep our customers happy :)</p></div>
+                    </div>
+                </div>
+            </article>
+
+            <article class="info-card" id="contact-information">
+                <div class="info-card-content">
+                    <div class="small-heading">Contact Information</div>
+                    <h2>We are here to help You</h2>
+                    <p>Have a question, want a special order, or have feedback? Use the details below or send us a message!</p>
+                    <div class="contact-detail-list">
+                        <div class="contact-detail"><span class="icon-box"><svg class="icon"><use href="#i-mail"></use></svg></span><span><strong>Email</strong><a href="mailto:narutofoods@gmail.com">narutofoods@gmail.com</a></span></div>
+                        <div class="contact-detail"><span class="icon-box"><svg class="icon"><use href="#i-phone"></use></svg></span><span><strong>Phone / WhatsApp</strong><a href="tel:+9112345678910">+91 1234 567910</a></span></div>
+                        <div class="contact-detail"><span class="icon-box"><svg class="icon"><use href="#i-sun"></use></svg></span><span><strong>Working Hours</strong>Every Day, 10 AM - 11 PM</span></div>
+                        <div class="contact-detail"><span class="icon-box"><svg class="icon"><use href="#i-message"></use></svg></span><span><strong>Instagram</strong>@narutofoods.official</span></div>
+                    </div>
+                    <a class="button button-primary" href="#contact" style="margin-top:22px">Send us a Message <svg class="icon"><use href="#i-arrow"></use></svg></a>
+                </div>
+            </article>
+        </section>
+
+        <section class="page-section contact-section" id="contact">
+            <div class="contact-heading">
+                <div class="small-heading">Get in Touch</div>
+                <h2>Tell us what you need</h2>
+                <p>Send us your question, special order, or feedback</p>
+            </div>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="contactReason">Why are you contacting us?</label>
+                        <select id="contactReason" name="reason" required>
+                            <option value="">Choose one</option>
+                            <option value="General Enquiry">General Enquiry</option>
+                            <option value="Custom Order">Custom Order</option>
+                            <option value="Complaint">Complaint on Food</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <label for="contactName">Your Name</label>
+                        <input id="contactName" name="name" type="text" placeholder="Enter your Name" autocomplete="name" maxlength="70" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="contactPhone">Phone Number</label>
+                        <input id="contactPhone" name="phone" type="tel" placeholder="Enter your Phone Number" autocomplete="tel" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="contactEmail">Email Address</label>
+                        <input id="contactEmail" name="email" type="email" placeholder="Enter your Email" autocomplete="email" required>
+                    </div>
+                    <div class="form-field full">
+                        <label for="contactAddress">Your Address</label>
+                        <input id="contactAddress" name="address" type="text" placeholder="House number, street, area" autocomplete="street-address" required>
+                    </div>
+                    <div class="form-field full">
+                        <label for="contactDescription">Your Message (up to 400 words)</label>
+                        <textarea id="contactDescription" name="description" placeholder="Write your Message here" rows="6" required></textarea>
+                        <div class="word-count" id="wordCount">0 / 400 words</div>
+                    </div>
+                </div>
+                <button class="button button-primary contact-submit" type="submit">Send Message <svg class="icon"><use href="#i-arrow"></use></svg></button>
+                <p class="contact-note"><svg class="icon"><use href="#i-info"></use></svg>We will contact you as soon as possible</p>
+                <div class="form-feedback" id="contactFeedback"></div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="page-footer">
+        <div class="footer-credits">
+            <span>Made with</span>
+            <svg class="footer-heart" viewBox="0 0 24 24"><path d="M20.8 8.7c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11a4.7 4.7 0 0 1 8.8-2.3 4.7 4.7 0 0 1 8.8 2.3Z"/></svg>
+            <span>By</span>
+            <span class="footer-names">Keshav <span>—</span> Arpit <span>—</span> Krishna <span>—</span> Tanishk</span>
+        </div>
+        <div class="footer-copyright">© 2026 Naruto Food Ordering UI. All rights reserved</div>
+    </footer>
+
+    <div class="modal-overlay" id="cartModal">
+        <section class="modal-box">
+            <div class="modal-header">
+                <div><h2 id="cartTitle">Your Cart</h2><p>Order your shortlisted picks and satisfy your cravings!</p></div>
+                <button class="close-button" type="button" data-close="cartModal">×</button>
+            </div>
+            <div class="modal-content">
+                <div id="cartItems"></div>
+                <div id="cartFooter"></div>
+            </div>
+        </section>
+    </div>
+
+    <div class="modal-overlay" id="checkoutModal">
+        <section class="modal-box">
+            <div class="modal-header">
+                <div><h2 id="checkoutTitle">Order Details</h2><p>Enter your details to place the order</p></div>
+                <button class="close-button" type="button" data-close="checkoutModal">×</button>
+            </div>
+            <div class="modal-content">
+                <form class="checkout-form" id="checkoutForm">
+                    <div class="form-grid">
+                        <div class="form-field full"><label for="customerName">Full name</label><input id="customerName" type="text" placeholder="Enter your full name" autocomplete="name" required maxlength="70"></div>
+                        <div class="form-field"><label for="customerPhone">Phone number</label><input id="customerPhone" type="tel" placeholder="10-digit mobile number" inputmode="numeric" pattern="[6-9][0-9]{9}" minlength="10" maxlength="10" required></div>
+                        <div class="form-field"><label for="customerLandmark">Landmark (optional)</label><input id="customerLandmark" type="text" placeholder="Nearby landmark" maxlength="80"></div>
+                        <div class="form-field full"><label for="customerAddress">Delivery address</label><textarea id="customerAddress" placeholder="House / flat number, street, area" autocomplete="street-address" rows="3" required maxlength="250"></textarea></div>
+                    </div>
+                    <div class="checkout-summary">
+                        <h3>Order Summary</h3>
+                        <div class="checkout-items" id="checkoutItems"></div>
+                        <div class="summary-line"><span>Subtotal</span><strong id="checkoutSubtotal">₹0</strong></div>
+                        <div class="summary-line"><span>Delivery Charge</span><strong id="checkoutDelivery">₹0</strong></div>
+                        <div class="summary-line total"><span>Total Payable</span><strong id="checkoutTotal">₹0</strong></div>
+                    </div>
+                    <p class="checkout-note">Complete the payment and we will pack your Order</p>
+                    <button class="button button-primary full-button" type="submit">Place my Order <svg class="icon"><use href="#i-arrow"></use></svg></button>
+                </form>
+            </div>
+        </section>
+    </div>
+
+    <div class="modal-overlay" id="ordersModal">
+        <section class="modal-box">
+            <div class="modal-header">
+                <div><h2 id="ordersTitle">Your Orders</h2><p>Your successful Orders</p></div>
+                <button class="close-button" type="button" data-close="ordersModal">×</button>
+            </div>
+            <div class="modal-content" id="ordersContent"></div>
+        </section>
+    </div>
+    <!-- Linked Javascript -->
+    <script type="text/javascript" src="script.js"></script>
+</body>
+</html>
