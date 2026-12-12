@@ -9,7 +9,7 @@
 <br>
 
 <a href="https://github.com/KeshavRatnJha/FoodOrderingUI">
-  <img src="https://i.ibb.co/qhsN4Xy/image.png" alt="Naruto Food Ordering Screenshot" width="75%">
+  <img src="https://github.com/user-attachments/assets/1c64e49e-a752-4dd8-9fbc-54e90acd65c1" alt="Naruto Food Ordering Screenshot" width="75%" />
 </a>
 </div>
 
